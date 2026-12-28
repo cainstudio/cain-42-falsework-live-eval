@@ -1,6 +1,6 @@
 # FALSEWORK — tested live on 26 code samples it was not tuned on
 
-**CAIN-42 is an AGI–RSI superorganism on a Byzantine trust fabric. It doesn't read prompts; it gates actions.**
+**CAIN-42 is an experimental research platform for governed recursive self-improvement (RSI). RSI beyond first-order gains is not shown.**
 Main repo: [CAIN-42-Superorganism](https://github.com/cainstudio/CAIN-42-Superorganism) · **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
 
 AI coding agents are rewarded for green checks. The cheapest green check is one that cannot fail: `return True`, a random "accuracy", a hard-coded `{"status": "success"}`. FALSEWORK reads code and grades it REAL / PARTIAL / STUB by finding exactly those fabrications — deterministically, no model, nothing executed.
